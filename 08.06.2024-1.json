@@ -1,0 +1,25 @@
+{
+    "name": "Connie Fitzgerald",
+    "age": 69,
+    "address": {
+        "street": "Garcia Loop",
+        "city": "Salazarstad",
+        "state": "Indiana",
+        "zip": "06259"
+    },
+    "contact": {
+        "phone": "432.976.9873",
+        "servicePhone": "800152799"
+    },
+    "birthday": "1956-06-06",
+    "ip": "222.246.89.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice play gun Mr. Then thank international.\nClose race this item. Financial hour hospital skill administration tree majority.",
+        "bio": "Theory lay beat hundred. Majority cell church program she free sound science. Song class final mean future option range.\nPosition similar culture and. Spend industry become measure fish specific."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
