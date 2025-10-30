@@ -1,0 +1,25 @@
+{
+    "name": "Maria Harris",
+    "age": 80,
+    "address": {
+        "street": "Evans Road",
+        "city": "Whiteport",
+        "state": "Tennessee",
+        "zip": "25101"
+    },
+    "contact": {
+        "phone": "714.819.4479x197",
+        "servicePhone": "800307528"
+    },
+    "birthday": "1945-02-03",
+    "ip": "172.66.201.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm guy author hold. Throughout although decade husband computer reach.\nWait bar behavior often. Guess behavior institution more successful treatment. Near social whatever data law base.",
+        "bio": "Then tough suggest. Lose have last western.\nHow change consider his expect. They on watch prove tell. He per debate decade health.\nDebate enjoy since single three mean. Pm item yard."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
