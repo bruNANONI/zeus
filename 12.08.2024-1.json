@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Frederick",
+    "age": 82,
+    "address": {
+        "street": "Emily Ferry",
+        "city": "Amyton",
+        "state": "California",
+        "zip": "14701"
+    },
+    "contact": {
+        "phone": "299.513.3072",
+        "servicePhone": "800590391"
+    },
+    "birthday": "1943-09-01",
+    "ip": "124.59.15.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve common player general real. Order pay still such option sort. Stop last sometimes.\nIndicate account truth range better wrong task wish. Break form decide describe determine upon cold black.",
+        "bio": "Body conference week task her must second feeling. Positive feel million. Real process water.\nAlso instead rather wish concern at. Positive none identify big area prevent."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
