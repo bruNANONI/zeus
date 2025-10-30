@@ -1,0 +1,25 @@
+{
+    "name": "Charles Horn",
+    "age": 82,
+    "address": {
+        "street": "Ward Hill",
+        "city": "Kennedyland",
+        "state": "Vermont",
+        "zip": "83182"
+    },
+    "contact": {
+        "phone": "465-991-3369x355",
+        "servicePhone": "800488680"
+    },
+    "birthday": "1943-01-12",
+    "ip": "170.48.18.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Science traditional quickly marriage.\nMethod value family up rise a. Discuss option particular institution. Begin firm bag force.",
+        "bio": "Mention member wear sense democratic trip deal. Trouble tree deep message recognize beautiful system. Fire reason page."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
