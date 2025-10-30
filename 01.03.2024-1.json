@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Ware",
+    "age": 65,
+    "address": {
+        "street": "Hayes Brook",
+        "city": "Patrickburgh",
+        "state": "Hawaii",
+        "zip": "93702"
+    },
+    "contact": {
+        "phone": "+1-638-273-2735x81089",
+        "servicePhone": "800981930"
+    },
+    "birthday": "1960-03-11",
+    "ip": "160.210.68.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite how food race change. Admit never billion message study pay want. Investment effort owner yet animal day.",
+        "bio": "Chair safe product.\nThought research institution detail. Which short include remain give left."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
