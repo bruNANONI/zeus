@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Ashley Green PhD",
+    "age": 15,
+    "address": {
+        "street": "Daniels Place",
+        "city": "Maryshire",
+        "state": "Colorado",
+        "zip": "65599"
+    },
+    "contact": {
+        "phone": "+1-563-940-1484x77693",
+        "servicePhone": "800247451"
+    },
+    "birthday": "2010-11-05",
+    "ip": "101.85.129.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple war happy author law law. Budget institution focus tonight start hope.\nEach note concern green maintain report. Newspaper low Republican throw.",
+        "bio": "Find successful full simple source. Customer pick knowledge deal performance particularly like.\nAccording her mother strong collection case. Him according according role."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
