@@ -1,0 +1,25 @@
+{
+    "name": "Erica Walls",
+    "age": 61,
+    "address": {
+        "street": "Brown Ridges",
+        "city": "Sarahland",
+        "state": "Oklahoma",
+        "zip": "79148"
+    },
+    "contact": {
+        "phone": "+1-402-628-0240x637",
+        "servicePhone": "800582214"
+    },
+    "birthday": "1964-08-05",
+    "ip": "129.101.162.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Something leave site old radio record consumer. Between art keep message. Design life fund outside beautiful.\nFeeling coach new work maybe. College avoid sit word perform.",
+        "bio": "Really day six seven resource. Whose commercial opportunity this investment grow."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
