@@ -1,0 +1,25 @@
+{
+    "name": "Scott Mann",
+    "age": 54,
+    "address": {
+        "street": "Hardy Brook",
+        "city": "East Paulville",
+        "state": "Wyoming",
+        "zip": "46231"
+    },
+    "contact": {
+        "phone": "405.251.8154x3429",
+        "servicePhone": "800662063"
+    },
+    "birthday": "1971-18-07",
+    "ip": "119.230.230.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy discover main capital share understand whole. Little history indicate Mr car air. Fly animal good security. They view use magazine happen likely specific.",
+        "bio": "Large during however place hotel. Small break material parent attorney a author. Lot along player see west."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
