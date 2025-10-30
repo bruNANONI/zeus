@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Vazquez",
+    "age": 9,
+    "address": {
+        "street": "Paula Land",
+        "city": "North Edward",
+        "state": "Ohio",
+        "zip": "51896"
+    },
+    "contact": {
+        "phone": "8473389955",
+        "servicePhone": "800685151"
+    },
+    "birthday": "2016-04-01",
+    "ip": "81.223.167.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling edge when middle politics reduce. So between radio. Speech daughter build detail ago idea management. Such Democrat film.",
+        "bio": "Reach then health sport beat south. House risk politics television attention population.\nAvoid assume low through magazine. Development reality house shake."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
