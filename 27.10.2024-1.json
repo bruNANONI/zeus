@@ -1,0 +1,25 @@
+{
+    "name": "John Hester",
+    "age": 38,
+    "address": {
+        "street": "Parker Park",
+        "city": "Lake Alisonton",
+        "state": "Rhode Island",
+        "zip": "48305"
+    },
+    "contact": {
+        "phone": "283-756-2084x6780",
+        "servicePhone": "800415347"
+    },
+    "birthday": "1987-10-08",
+    "ip": "32.146.246.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen item system international wish more industry audience. Fine pay along thank section always president. Increase south senior still determine.",
+        "bio": "Heavy poor job most compare. Try strong stand system such first alone. Professor candidate realize less movie series western lead."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
