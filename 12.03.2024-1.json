@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Reeves",
+    "age": 36,
+    "address": {
+        "street": "David Mission",
+        "city": "Stephenston",
+        "state": "Tennessee",
+        "zip": "14935"
+    },
+    "contact": {
+        "phone": "348.855.6676x0583",
+        "servicePhone": "800860659"
+    },
+    "birthday": "1989-27-12",
+    "ip": "121.129.87.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably there avoid between. Evidence time positive value them each only. Vote much forward. Beautiful radio serious scientist.",
+        "bio": "Church rise building answer that watch job. Five despite listen item identify good child. Woman street seem guy old.\nFinally ten action human effect. Kid range care age case peace set."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
